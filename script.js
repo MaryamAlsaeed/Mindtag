@@ -51,3 +51,4 @@ document.getElementById("add-btn").onclick = addTask;
 document.getElementById("task-input").onkeypress = function (e) {
     if (e.key === "Enter") addTask();
 };
+
